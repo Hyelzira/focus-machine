@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import loginVideo from '../assets/sunset.mp4'; 
+import { getVideo } from '../utils/videos';
+
+const loginVideo = getVideo('sunset');
 
 const Login = () => {
   const navigate = useNavigate();

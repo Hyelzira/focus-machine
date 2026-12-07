@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import aboutVideo from '../assets/ocean.mp4'; 
+import { getVideo } from '../utils/videos';
+
+const aboutVideo = getVideo('ocean');
 
 const About = () => {
   return (
@@ -8,7 +10,7 @@ const About = () => {
     <div className="w-full bg-[#FAF9F6] dark:bg-gray-900 text-[#2C3E35] dark:text-gray-100 font-['Times_New_Roman',_Times,_serif] min-h-screen">
       
       {/* 1. FULL-SCREEN CINEMATIC HERO (Video + Text merged) */}
-      <section className="relative w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
+      <section className="relative bg-[#2C3E35] w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         
         {/* The Background Video */}
         <video 
