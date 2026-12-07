@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -23,3 +24,8 @@ dist-ssr
 *.sln
 *.sw?
 *.mp4
+=======
+node_modules
+dist
+.netlify
+>>>>>>> f421ddc292063d39dda9c634ff76b784d4970df2

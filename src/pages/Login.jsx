@@ -21,7 +21,6 @@ const Login = () => {
   };
 
   return (
-    // 1. Added font-['Times_New_Roman',_Times,_serif] to the main wrapper
     <div className="relative min-h-screen w-full flex items-center justify-center py-12 px-4 overflow-hidden bg-[#F5F2EB] dark:bg-gray-900 transition-colors duration-500 font-['Times_New_Roman',_Times,_serif]">
       
       {/* Background Video */}
@@ -32,7 +31,7 @@ const Login = () => {
         playsInline 
         className="absolute inset-0 w-full h-full object-cover z-0"
       >
-        {/* Updated: Removed curly braces and used direct string path */}
+        {/* The direct path to your public folder */}
         <source src="/sunset.mp4" type="video/mp4" />
       </video>
 
@@ -60,7 +59,6 @@ const Login = () => {
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
               required
-              // Added font-serif to the input so typed text matches
               className="w-full px-4 py-3.5 rounded-xl border border-white/20 bg-white/10 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-white/50 transition-all backdrop-blur-md font-['Times_New_Roman',_Times,_serif]"
             />
           </div>
@@ -76,7 +74,6 @@ const Login = () => {
             />
           </div>
 
-          {/* Kept buttons in font-sans so they stay clean and modern */}
           <button 
             type="submit"
             className="mt-4 w-full bg-[#4A7C59] hover:bg-[#3D664A] text-white font-sans font-extrabold py-4 rounded-xl shadow-lg shadow-black/20 transition-all hover:-translate-y-0.5 border border-white/10"
