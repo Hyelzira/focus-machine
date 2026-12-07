@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import aboutVideo from '../assets/ocean.mp4'; 
 
 const About = () => {
   return (
@@ -18,7 +17,8 @@ const About = () => {
           playsInline 
           className="absolute inset-0 w-full h-full object-cover z-0"
         >
-          <source src={aboutVideo} type="video/mp4" />
+          {/* Updated: Removed curly braces and used direct string path */}
+          <source src="/ocean.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 

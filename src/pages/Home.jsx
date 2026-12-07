@@ -1,8 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import calmVideo from '../assets/grassland.mp4'; 
-import footerVideo from '../assets/waves.mp4';
 
 const Home = () => {
   const { t } = useTranslation();
@@ -21,7 +19,8 @@ const Home = () => {
       {/* 1. HERO SECTION */}
       <section className="relative w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[85vh] min-h-[600px] flex items-center justify-center overflow-hidden">
         <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0">
-          <source src={calmVideo} type="video/mp4" />
+          {/* Updated: Removed curly braces and used direct string path */}
+          <source src="/grassland.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 z-10 bg-black/30"></div>
         <div className="relative z-20 text-center px-6 max-w-4xl mx-auto w-full">
@@ -133,7 +132,8 @@ const Home = () => {
       {/* 6. FULL-WIDTH CTA & VIDEO BLEND */}
       <section className="relative w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[500px] flex items-center justify-center overflow-hidden">
         <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0">
-          <source src={footerVideo} type="video/mp4" />
+          {/* Updated: Removed curly braces and used direct string path */}
+          <source src="/waves.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 z-10 bg-black/50"></div>
         <div className="absolute bottom-0 left-0 right-0 h-32 z-10 bg-gradient-to-t from-gray-900 to-transparent"></div>

@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import logoImg from '../assets/logo.png';
 
 const Complete = () => {
   const navigate = useNavigate();
@@ -65,8 +64,9 @@ const Complete = () => {
         {/* Animated Success Icon with Custom Logo */}
         <div className="w-24 h-24 bg-[#E8F0EA] dark:bg-gray-800 rounded-full flex items-center justify-center mb-8 shadow-sm border border-[#4A7C59]/20 dark:border-gray-700 relative overflow-hidden">
            <div className="absolute inset-0 bg-[#4A7C59]/20 dark:bg-[#4A7C59]/40 blur-xl rounded-full"></div>
+           {/* Updated: Removed the curly braces and used a direct string path */}
            <img 
-             src={logoImg} 
+             src="/logo.png" 
              alt="Focus Machine Logo" 
              className="w-full h-full object-contain scale-[2.5] relative z-10" 
            />

@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import logoImg from '../assets/logo.png';
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -39,7 +38,8 @@ const Navbar = () => {
           
           {/* Brand & Logo */}
           <Link to="/" className="flex items-center gap-3 text-[#4A7C59] dark:text-[#A3B18A] hover:opacity-80 transition-opacity z-50" onClick={closeMenu}>
-           <img src={logoImg} alt="Focus Machine Logo" className="w-8 h-8 object-contain" />
+           {/* Updated: Removed the curly braces and used a direct string path */}
+           <img src="/logo.png" alt="Focus Machine Logo" className="w-8 h-8 object-contain" />
             <span className="flex flex-col">
               {/* Increased to text-2xl to compensate for Times New Roman being smaller */}
               <strong className="text-2xl font-bold text-[#2C3E35] dark:text-white leading-tight tracking-tight ml-1">Focus Machine</strong>

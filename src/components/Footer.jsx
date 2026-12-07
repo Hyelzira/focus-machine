@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import logoImg from '../assets/logo.png';
 
 const Footer = () => {
   return (
@@ -11,7 +10,8 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-start gap-6">
           <div className="max-w-sm">
             <Link to="/" className="flex items-center gap-2 text-[#4A7C59] dark:text-[#A3B18A] font-bold text-xl mb-4">
-              <img src={logoImg} alt="Focus Machine Logo" className="w-10 h-10" />
+              {/* Updated: Removed the curly braces and used a direct string path */}
+              <img src="/logo.png" alt="Focus Machine Logo" className="w-10 h-10" />
               Focus Machine
             </Link>
             <p className="text-sm text-[#607367] dark:text-gray-400 leading-relaxed">

@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import loginVideo from '../assets/sunset.mp4'; 
 
 const Login = () => {
   const navigate = useNavigate();
@@ -33,7 +32,8 @@ const Login = () => {
         playsInline 
         className="absolute inset-0 w-full h-full object-cover z-0"
       >
-        <source src={loginVideo} type="video/mp4" />
+        {/* Updated: Removed curly braces and used direct string path */}
+        <source src="/sunset.mp4" type="video/mp4" />
       </video>
 
       {/* Cinematic Overlay */}
