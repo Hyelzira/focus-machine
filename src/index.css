@@ -2,9 +2,7 @@
 @import "tailwindcss";
 
 /* 1. Enable class-based dark mode for Tailwind v4 */
-/* stylelint-disable at-rule-no-unknown */
 @custom-variant dark (&:where(.dark, .dark *));
-/* stylelint-enable at-rule-no-unknown */
 
 body {
   font-family: 'Nunito', sans-serif;
