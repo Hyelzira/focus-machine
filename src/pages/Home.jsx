@@ -1,8 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import calmVideo from '../assets/grassland.mp4'; 
-import footerVideo from '../assets/waves.mp4';
+import { getVideo } from '../utils/videos';
+
+const calmVideo = getVideo('grassland');
+const footerVideo = getVideo('waves');
 
 const Home = () => {
   const { t } = useTranslation();
@@ -19,7 +21,7 @@ const Home = () => {
     <div className="w-full flex flex-col bg-[#FAF9F6] dark:bg-gray-900 text-[#2C3E35] dark:text-gray-100 font-['Times_New_Roman',_Times,_serif]">
       
       {/* 1. HERO SECTION */}
-      <section className="relative w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[85vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+      <section className="relative bg-[#2C3E35] w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[85vh] min-h-[600px] flex items-center justify-center overflow-hidden">
         <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0">
           <source src={calmVideo} type="video/mp4" />
         </video>
@@ -131,7 +133,7 @@ const Home = () => {
       </section>
 
       {/* 6. FULL-WIDTH CTA & VIDEO BLEND */}
-      <section className="relative w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[500px] flex items-center justify-center overflow-hidden">
+      <section className="relative bg-[#2C3E35] w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] h-[500px] flex items-center justify-center overflow-hidden">
         <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0">
           <source src={footerVideo} type="video/mp4" />
         </video>
